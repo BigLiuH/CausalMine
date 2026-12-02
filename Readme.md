@@ -1,4 +1,4 @@
-# CausalMine: causality-aware hard negative mining for robust circRNA–miRNA interaction prediction
+# CausalMine: diffusion-guided hard negative mining and two-stage graph representation learning for circRNA–miRNA interaction prediction
 ## Introduction
 
 **CausalMine** is a computational framework designed to predict circRNA–miRNA interactions (CMIs). The method integrates multi-source biological information (sequence features, disease associations, and known interaction networks) and applies a hierarchical feature extraction strategy combined with causally regularized hard negative mining for improved predictive performance.
